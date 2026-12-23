@@ -13,8 +13,8 @@ I'm **Gaurav Verma**, a Python-focused **Automation, AI & DevOps Engineer** from
 - 🔭 Currently building automation systems, creator pipelines, and PC price-tracking tools
 - 🧠 Interested in local LLMs, workflow automation, scraping, DevOps, and AI agents
 - 🎥 Creating automated content pipelines for YouTube channels
-- 🌐 Portfolio: [gaurav.vermabox.dev](https://gaurav.vermabox.dev/)
-- 📄 Resume: [View Resume](https://gaurav.vermabox.dev/static/resume.pdf)
+- 🌐 Portfolio: [gaurav.vermabox.dev](https://gaurav.vermabox.de/)
+- 📄 Resume: [View Resume](https://gaurav.vermabox.de/static/resume.pdf)
 
 😄 **Pronouns:** He/His  
 ⚡ **Fun fact:** I spend a lot of time gaming, coding, and automating anything repetitive.
@@ -41,9 +41,9 @@ A real-time PC parts price comparison platform for Indian retailers.
 - Tracks thousands of PC component listings across vendors
 - Shows price history, smart alerts, charts, and build guidance
 - Built with **Python, Flask, Requests, Pandas, Plotly, Tailwind CSS**
-- Project page: [PartsRadar case study](https://gaurav.vermabox.dev/project/partsradar)
+- Project page: [PartsRadar case study](https://gaurav.vermabox.de/project/partsradar)
 
-#### [Beastly Neon YouTube Pipeline](https://gaurav.vermabox.dev/project/beastly-neon-youtube-pipeline)
+#### [Beastly Neon YouTube Pipeline](https://gaurav.vermabox.de/project/beastly-neon-youtube-pipeline)
 An automated gaming-content pipeline that turns raw gameplay into YouTube-ready highlight reels.
 
 - Detects, trims, and combines gameplay clips
@@ -52,14 +52,14 @@ An automated gaming-content pipeline that turns raw gameplay into YouTube-ready 
 - Tech: **Python, FFmpeg, SQL, API Automation**
 - Channel: [@beastly_neon](https://www.youtube.com/@beastly_neon)
 
-#### [Nether Teller / Whispers of the Nether Pipeline](https://gaurav.vermabox.dev/project/nether-teller-whispers-of-the-nether-pipeline)
+#### [Whispers Pipeline](https://gaurav.vermabox.de/project/nether-teller-whispers-of-the-nether-pipeline)
 A generative horror-story pipeline for short-form video creation.
 
 - Generates horror stories using local LLMs
 - Creates narration, AI visuals, subtitles, and edited scenes
 - Uploads completed videos automatically to YouTube
 - Tech: **Python, Local LLMs, TTS, AI Art, OpenCV, FFmpeg, YouTube API**
-- Channel: [@NetherTeller](https://www.youtube.com/@NetherTeller)
+
 
 ---
 
